@@ -1,0 +1,92 @@
+{% extends 'fertilizer/base.html' %}
+
+{% block title %}About - AgriNova{% endblock %}
+
+{% block content %}
+<div class="min-h-screen bg-gradient-to-br from-green-50 to-blue-50 py-12">
+    <div class="max-w-4xl mx-auto px-4">
+        <!-- Mission Section -->
+        <div class="bg-white rounded-2xl shadow-xl p-8 mb-12">
+            <div class="text-center mb-8">
+                <h1 class="text-4xl font-bold text-gray-800 mb-4">About AgriNova</h1>
+                <div class="w-24 h-1 bg-green-600 mx-auto"></div>
+            </div>
+            
+            <div class="text-center">
+                <h2 class="text-2xl font-semibold text-green-600 mb-6">Our Mission</h2>
+                <p class="text-xl text-gray-700 leading-relaxed">
+                    AgriNova helps farmers choose the right fertilizer for the right soil and crop. 
+                    We believe that with the right knowledge and tools, every farmer can achieve better yields 
+                    and contribute to sustainable agriculture.
+                </p>
+            </div>
+        </div>
+
+        <!-- Features Grid -->
+        <div class="grid md:grid-cols-2 gap-8 mb-12">
+            <div class="bg-white rounded-xl shadow-lg p-6">
+                <div class="text-center">
+                    <div class="bg-green-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-brain text-green-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Smart Technology</h3>
+                    <p class="text-gray-600">Our recommendation system uses proven agricultural practices to suggest the best fertilizers for your specific conditions.</p>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-xl shadow-lg p-6">
+                <div class="text-center">
+                    <div class="bg-green-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-leaf text-green-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Sustainable Farming</h3>
+                    <p class="text-gray-600">We promote sustainable farming practices that protect the environment while maximizing crop yields.</p>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-xl shadow-lg p-6">
+                <div class="text-center">
+                    <div class="bg-green-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-users text-green-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Farmer-Centric</h3>
+                    <p class="text-gray-600">Designed by farmers, for farmers. We understand the challenges and provide practical solutions.</p>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-xl shadow-lg p-6">
+                <div class="text-center">
+                    <div class="bg-green-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-chart-line text-green-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Better Yields</h3>
+                    <p class="text-gray-600">Our recommendations help farmers achieve better crop yields through optimized fertilizer usage.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Values Section -->
+        <div class="bg-green-600 text-white rounded-2xl p-8 text-center">
+            <h2 class="text-3xl font-bold mb-6">Our Values</h2>
+            <div class="grid md:grid-cols-3 gap-6">
+                <div>
+                    <i class="fas fa-heart text-4xl mb-4"></i>
+                    <h3 class="text-xl font-semibold mb-2">Passion</h3>
+                    <p>We are passionate about helping farmers succeed.</p>
+                </div>
+                <div>
+                    <i class="fas fa-shield-alt text-4xl mb-4"></i>
+                    <h3 class="text-xl font-semibold mb-2">Trust</h3>
+                    <p>Building trust through reliable and accurate recommendations.</p>
+                </div>
+                <div>
+                    <i class="fas fa-handshake text-4xl mb-4"></i>
+                    <h3 class="text-xl font-semibold mb-2">Support</h3>
+                    <p>Providing continuous support to the farming community.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
+

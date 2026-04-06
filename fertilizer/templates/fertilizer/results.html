@@ -1,0 +1,71 @@
+{% extends 'fertilizer/base.html' %}
+
+{% block title %}Fertilizer Recommendations - AgriNova{% endblock %}
+
+{% block content %}
+<div class="min-h-screen bg-gradient-to-br from-green-50 to-blue-50 py-12">
+    <div class="max-w-7xl mx-auto px-4">
+        <!-- Header -->
+        <div class="text-center mb-12">
+            <h1 class="text-4xl font-bold text-gray-800 mb-4">Your Fertilizer Recommendations</h1>
+            <div class="bg-white rounded-lg p-6 shadow-lg inline-block">
+                <p class="text-xl text-gray-700">
+                    <span class="font-semibold text-green-600">{{ crop }}</span> on 
+                    <span class="font-semibold text-green-600">{{ soil_type }}</span> soil
+                </p>
+            </div>
+        </div>
+
+        <!-- Recommendations Grid -->
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 mb-12">
+            {% for fertilizer in recommendations %}
+            <div class="bg-white rounded-2xl shadow-xl overflow-hidden hover:shadow-2xl transition duration-300 transform hover:-translate-y-2">
+                <div class="h-48 bg-gradient-to-br from-green-400 to-green-600 flex items-center justify-center">
+                    <i class="fas fa-seedling text-white text-6xl"></i>
+                </div>
+                <div class="p-6">
+                    <h3 class="text-2xl font-bold text-gray-800 mb-3">{{ fertilizer.name }}</h3>
+                    <p class="text-gray-600 mb-4">{{ fertilizer.description }}</p>
+                    <div class="bg-green-50 rounded-lg p-3">
+                        <p class="text-sm text-green-700">
+                            <i class="fas fa-check-circle mr-1"></i>
+                            <strong>Suitable for:</strong> {{ fertilizer.suitable_crops }}
+                        </p>
+                    </div>
+                </div>
+            </div>
+            {% endfor %}
+        </div>
+
+        <!-- Action Buttons -->
+        <div class="text-center space-x-4">
+            <a href="{% url 'suggest_fertilizer' %}" 
+               class="bg-green-600 hover:bg-green-700 text-white font-bold py-3 px-8 rounded-lg transition duration-300 inline-block">
+                <i class="fas fa-redo mr-2"></i>Get New Suggestions
+            </a>
+            <a href="{% url 'home' %}" 
+               class="bg-gray-600 hover:bg-gray-700 text-white font-bold py-3 px-8 rounded-lg transition duration-300 inline-block">
+                <i class="fas fa-home mr-2"></i>Back to Home
+            </a>
+        </div>
+
+        <!-- Tips Section -->
+        <div class="mt-16 bg-yellow-50 rounded-lg p-8">
+            <h3 class="text-2xl font-bold text-yellow-800 mb-4">
+                <i class="fas fa-lightbulb mr-2"></i>Farming Tips
+            </h3>
+            <div class="grid md:grid-cols-2 gap-6">
+                <div>
+                    <h4 class="font-semibold text-yellow-700 mb-2">Application Timing</h4>
+                    <p class="text-yellow-600">Apply fertilizers during the early morning or late evening for better absorption.</p>
+                </div>
+                <div>
+                    <h4 class="font-semibold text-yellow-700 mb-2">Soil Testing</h4>
+                    <p class="text-yellow-600">Regular soil testing helps determine the exact nutrient requirements.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
+

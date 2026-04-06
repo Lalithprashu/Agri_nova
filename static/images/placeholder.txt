@@ -1,0 +1,17 @@
+# Fertilizer Images Placeholder
+# In a real project, you would add actual fertilizer images here:
+# - urea.jpg
+# - dap.jpg
+# - npk.jpg
+# - potash.jpg
+# - superphosphate.jpg
+# - compost.jpg
+# - ammonium_sulphate.jpg
+# - organic_manure.jpg
+
+# For now, the templates use Font Awesome icons as placeholders
+
+
+
+
+

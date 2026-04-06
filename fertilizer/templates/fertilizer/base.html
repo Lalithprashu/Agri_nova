@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}AgriNova - Smart Fertilizer Advisor{% endblock %}</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body class="bg-gray-50">
+    <!-- Navbar -->
+    <nav class="bg-green-600 shadow-lg">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center">
+                    <a href="{% url 'home' %}" class="text-white text-xl font-bold">
+                        <i class="fas fa-seedling mr-2"></i>AgriNova
+                    </a>
+                </div>
+                <div class="flex items-center space-x-8">
+                    <a href="{% url 'home' %}" class="text-white hover:text-green-200 transition duration-300">Home</a>
+                    <a href="{% url 'suggest_fertilizer' %}" class="text-white hover:text-green-200 transition duration-300">Suggest Fertilizer</a>
+                    <a href="{% url 'about' %}" class="text-white hover:text-green-200 transition duration-300">About</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+        {% block content %}
+        {% endblock %}
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-8 mt-16">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <p>&copy; 2025 AgriNova | Designed for Farmers</p>
+        </div>
+    </footer>
+</body>
+</html>
+

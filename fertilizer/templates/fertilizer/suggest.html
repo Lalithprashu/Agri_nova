@@ -1,0 +1,71 @@
+{% extends 'fertilizer/base.html' %}
+
+{% block title %}Suggest Fertilizer - AgriNova{% endblock %}
+
+{% block content %}
+<div class="min-h-screen bg-gradient-to-br from-green-50 to-blue-50 py-12">
+    <div class="max-w-4xl mx-auto px-4">
+        <div class="text-center mb-12">
+            <h1 class="text-4xl font-bold text-gray-800 mb-4">Get Fertilizer Suggestions</h1>
+            <p class="text-xl text-gray-600">Tell us about your crop and soil to get personalized recommendations</p>
+        </div>
+
+        <div class="bg-white rounded-2xl shadow-xl p-8">
+            <form method="post" class="space-y-8">
+                {% csrf_token %}
+                
+                <!-- Crop Selection -->
+                <div>
+                    <label class="block text-lg font-semibold text-gray-700 mb-4">
+                        <i class="fas fa-seedling text-green-600 mr-2"></i>Select Your Crop
+                    </label>
+                    <select name="crop" required 
+                            class="w-full p-4 border-2 border-gray-300 rounded-lg focus:border-green-500 focus:outline-none text-lg">
+                        <option value="">Choose your crop...</option>
+                        <option value="Rice">Rice</option>
+                        <option value="Wheat">Wheat</option>
+                        <option value="Maize">Maize</option>
+                        <option value="Cotton">Cotton</option>
+                        <option value="Tomato">Tomato</option>
+                    </select>
+                </div>
+
+                <!-- Soil Type Selection -->
+                <div>
+                    <label class="block text-lg font-semibold text-gray-700 mb-4">
+                        <i class="fas fa-mountain text-green-600 mr-2"></i>Select Your Soil Type
+                    </label>
+                    <select name="soil_type" required 
+                            class="w-full p-4 border-2 border-gray-300 rounded-lg focus:border-green-500 focus:outline-none text-lg">
+                        <option value="">Choose your soil type...</option>
+                        <option value="Clay">Clay</option>
+                        <option value="Sandy">Sandy</option>
+                        <option value="Loamy">Loamy</option>
+                        <option value="Alluvial">Alluvial</option>
+                    </select>
+                </div>
+
+                <!-- Submit Button -->
+                <div class="text-center">
+                    <button type="submit" 
+                            class="bg-green-600 hover:bg-green-700 text-white font-bold py-4 px-12 rounded-lg text-xl transition duration-300 transform hover:scale-105">
+                        <i class="fas fa-search mr-2"></i>Get Suggestions
+                    </button>
+                </div>
+            </form>
+        </div>
+
+        <!-- Info Section -->
+        <div class="mt-12 bg-blue-50 rounded-lg p-6">
+            <h3 class="text-xl font-semibold text-blue-800 mb-3">
+                <i class="fas fa-info-circle mr-2"></i>How It Works
+            </h3>
+            <p class="text-blue-700">
+                Our smart recommendation system analyzes your crop type and soil conditions to suggest the most suitable fertilizers. 
+                Each recommendation is based on agricultural best practices and proven results.
+            </p>
+        </div>
+    </div>
+</div>
+{% endblock %}
+

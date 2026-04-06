@@ -1,0 +1,56 @@
+{% extends 'fertilizer/base.html' %}
+
+{% block content %}
+<!-- Hero Section -->
+<div class="relative h-screen bg-gradient-to-r from-green-600 to-green-800">
+    <div class="absolute inset-0 bg-black opacity-40"></div>
+    <div class="relative z-10 flex items-center justify-center h-full">
+        <div class="text-center text-white px-4">
+            <h1 class="text-5xl md:text-7xl font-bold mb-6">
+                Welcome to AgriNova
+            </h1>
+            <p class="text-xl md:text-2xl mb-8">
+                Smart Fertilizer Advisor
+            </p>
+            <h2 class="text-3xl md:text-4xl font-semibold mb-8">
+                Better Fertilizers for Better Yield
+            </h2>
+            <a href="{% url 'suggest_fertilizer' %}" 
+               class="bg-white text-green-600 px-8 py-4 rounded-lg text-xl font-semibold hover:bg-green-50 transition duration-300 inline-block">
+                Get Fertilizer Suggestions
+            </a>
+        </div>
+    </div>
+</div>
+
+<!-- Features Section -->
+<div class="py-16 bg-white">
+    <div class="max-w-7xl mx-auto px-4">
+        <h2 class="text-3xl font-bold text-center mb-12 text-gray-800">Why Choose AgriNova?</h2>
+        <div class="grid md:grid-cols-3 gap-8">
+            <div class="text-center p-6">
+                <div class="bg-green-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                    <i class="fas fa-leaf text-green-600 text-2xl"></i>
+                </div>
+                <h3 class="text-xl font-semibold mb-2">Smart Recommendations</h3>
+                <p class="text-gray-600">Get personalized fertilizer suggestions based on your crop and soil type.</p>
+            </div>
+            <div class="text-center p-6">
+                <div class="bg-green-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                    <i class="fas fa-chart-line text-green-600 text-2xl"></i>
+                </div>
+                <h3 class="text-xl font-semibold mb-2">Better Yields</h3>
+                <p class="text-gray-600">Optimize your farming with the right fertilizers for maximum productivity.</p>
+            </div>
+            <div class="text-center p-6">
+                <div class="bg-green-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                    <i class="fas fa-users text-green-600 text-2xl"></i>
+                </div>
+                <h3 class="text-xl font-semibold mb-2">Farmer Friendly</h3>
+                <p class="text-gray-600">Designed specifically for farmers with easy-to-use interface.</p>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
+
